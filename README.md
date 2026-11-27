@@ -4,7 +4,7 @@
 
 [![Відкрити сайт](https://img.shields.io/badge/%D0%92%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D0%B8_%D1%81%D0%B0%D0%B9%D1%82-22e8ff?style=for-the-badge&logo=githubpages&logoColor=white)](https://getik124.github.io/lr2/)
 
-Лабораторна робота: каталог з кошиком на Vue 3 + Vite. Сайт публікується на GitHub Pages автоматично після кожного push у `main`.
+Лабораторна робота: каталог з кошиком на Vue 3 + Vite. Сайт публікується на GitHub Pages з гілки `gh-pages` командою `npm run deploy`.
 
 ## Запуск
 
